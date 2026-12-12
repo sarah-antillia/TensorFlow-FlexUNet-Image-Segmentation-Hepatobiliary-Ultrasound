@@ -1,5 +1,5 @@
 rem dataset_stat.bat
 
-python ../../../src/DatasetStatistics.py ../../../dataset/LUS-7SEG
+python ../../../src/DatasetStatistics.py ../../../dataset/LUS-7Seg
 
 
