@@ -1,5 +1,5 @@
 <h2>TensorFlow-FlexUNet-Image-Segmentation-Hepatobiliary-Ultrasound (2026/12/12)</h2>
-Toshiyuki Arai<br>
+Sarah T. Arai<br>
 Software Laboratory antillia.com<br><br>
 This is the first experiment of Image Segmentation for <b>Hepatobiliary-Ultrasound</b>
  based on
